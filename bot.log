@@ -1,0 +1,36 @@
+2025-10-24 00:00:00 INFO Bot log initialized.
+2025-10-24 21:55:40 [INFO] Bot log initialized.
+2025-10-24 21:55:41 [INFO] \u2705 Binance Client initialized (testnet=True)
+2025-10-24 21:55:41 [INFO] Placing MARKET order: BUY 0.01 BTCUSDT
+2025-10-24 21:55:41 [INFO] Order response: {}
+2025-10-24 21:56:50 [INFO] Bot log initialized.
+2025-10-24 21:56:51 [INFO] \u2705 Binance Client initialized (testnet=True)
+2025-10-24 21:56:51 [INFO] Placing MARKET order: BUY 0.01 BTCUSDT
+2025-10-24 21:56:51 [INFO] Order response: {}
+2025-10-24 21:56:51 [ERROR] Error placing market order: 'orderId'
+2025-10-24 21:59:15 [INFO] Bot log initialized.
+2025-10-24 21:59:15 [INFO] \u2705 Binance Client initialized (testnet=True)
+2025-10-24 21:59:15 [INFO] Placing MARKET order: BUY 0.01 BTCUSDT
+2025-10-24 21:59:15 [WARNING] \u26a0\ufe0f Unexpected response: {}
+2025-10-24 22:00:10 [INFO] Bot log initialized.
+2025-10-24 22:00:10 [INFO] \u2705 Binance Futures Client initialized (testnet=True)
+2025-10-24 22:00:10 [INFO] Placing MARKET order: BUY 0.01 BTCUSDT
+2025-10-24 22:00:10 [ERROR] \u274c Error placing MARKET order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2025-10-24 22:22:06 [INFO] Bot log initialized.
+2025-10-24 22:22:06 [INFO] \u2705 Binance Futures Client initialized (testnet=True)
+2025-10-24 22:22:06 [INFO] Placing MARKET order: BUY 0.01 BTCUSDT
+2025-10-24 22:22:07 [INFO] \u2705 MARKET order placed successfully!
+Symbol: BTCUSDT
+Side: BUY
+Quantity: 0.01
+Order ID: 6941075784
+Status: NEW
+2025-10-24 22:25:04 [INFO] Bot log initialized.
+2025-10-24 22:25:04 [INFO] \u2705 Binance Futures Client initialized (testnet=True)
+2025-10-24 22:25:04 [INFO] Placing MARKET order: BUY 0.01 BTCUSDT
+2025-10-24 22:25:04 [INFO] \u2705 MARKET order placed successfully!
+Symbol: BTCUSDT
+Side: BUY
+Quantity: 0.01
+Order ID: 6941422463
+Status: NEW
