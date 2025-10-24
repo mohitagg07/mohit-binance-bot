@@ -34,3 +34,17 @@ Side: BUY
 Quantity: 0.01
 Order ID: 6941422463
 Status: NEW
+2025-10-24 22:45:05 [INFO] Bot log initialized.
+2025-10-24 22:45:05 [INFO] \u2705 Binance Futures Client initialized (testnet=True)
+2025-10-24 22:45:05 [INFO] Placing MARKET order: BUY 0.01 BTCUSDT
+2025-10-24 22:45:05 [INFO] \u2705 MARKET order placed successfully!
+Symbol: BTCUSDT
+Side: BUY
+Quantity: 0.01
+Order ID: 6943738986
+Status: NEW
+2025-10-24 22:45:13 [INFO] Bot log initialized.
+2025-10-24 22:45:14 [INFO] \u2705 Binance Futures Client initialized (testnet=True)
+2025-10-24 22:45:14 [INFO] Placing LIMIT order: SELL 0.01 BTCUSDT @ 70000
+2025-10-24 22:45:14 [ERROR] Error placing limit order: APIError(code=-4024): Limit price can't be lower than 104668.81.
+2025-10-24 22:45:25 [INFO] Bot log initialized.
